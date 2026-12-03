@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 640" width="894" height="640" role="img" aria-label="3D activity graph: 1250 GitHub contributions in the last year rendered as an isometric bar city.">
-<title>KICK.EXE contribution city - 3D activity, 1250 contributions in the last year</title>
-<desc>Isometric 3D bar chart of the same public contribution data as the stunt track: one bar per day, height follows the daily contribution count. 107 active days; best day 241 contributions on Nov 23, 2026.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 640" width="894" height="640" role="img" aria-label="3D activity graph: 1252 GitHub contributions in the last year rendered as an isometric bar city.">
+<title>KICK.EXE contribution city - 3D activity, 1252 contributions in the last year</title>
+<desc>Isometric 3D bar chart of the same public contribution data as the stunt track: one bar per day, height follows the daily contribution count. 109 active days; best day 241 contributions on Nov 23, 2026.</desc>
 <rect width="894" height="640" fill="#F5F5F5" rx="10"/>
 <rect x="10" y="10" width="874" height="620" fill="none" stroke="#e3ddd2" stroke-width="1.5" rx="8"/>
 <rect x="10" y="10" width="64" height="5" fill="#E5252A" rx="2.5"/>
@@ -578,9 +578,9 @@
 <g><title>77 contributions on 2026-11-28</title><path d="M 720.0 520.4 L 733.0 526.9 L 733.0 567.0 L 720.0 560.5 Z" fill="#654906"/>
 <path d="M 746.0 520.4 L 733.0 526.9 L 733.0 567.0 L 746.0 560.5 Z" fill="#8f6808"/>
 <path d="M 733.0 513.9 L 746.0 520.4 L 733.0 526.9 L 720.0 520.4 Z" fill="#B8860B"/></g>
-<text x="30" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">1250</text>
+<text x="30" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">1252</text>
 <text x="30" y="616" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.5">CONTRIBUTIONS / YEAR</text>
-<text x="230" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">107</text>
+<text x="230" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">109</text>
 <text x="230" y="616" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.5">ACTIVE DAYS</text>
 <text x="400" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">241</text>
 <text x="400" y="616" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.5">BEST DAY - NOV 23, 2026</text>
