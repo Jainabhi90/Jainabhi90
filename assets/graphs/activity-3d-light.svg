@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 640" width="894" height="640" role="img" aria-label="3D activity graph: 1278 GitHub contributions in the last year rendered as an isometric bar city.">
-<title>KICK.EXE contribution city - 3D activity, 1278 contributions in the last year</title>
-<desc>Isometric 3D bar chart of the same public contribution data as the stunt track: one bar per day, height follows the daily contribution count. 110 active days; best day 248 contributions on Nov 23, 2026.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 640" width="894" height="640" role="img" aria-label="3D activity graph: 1279 GitHub contributions in the last year rendered as an isometric bar city.">
+<title>KICK.EXE contribution city - 3D activity, 1279 contributions in the last year</title>
+<desc>Isometric 3D bar chart of the same public contribution data as the stunt track: one bar per day, height follows the daily contribution count. 111 active days; best day 248 contributions on Nov 23, 2026.</desc>
 <rect width="894" height="640" fill="#F5F5F5" rx="10"/>
 <rect x="10" y="10" width="874" height="620" fill="none" stroke="#e3ddd2" stroke-width="1.5" rx="8"/>
 <rect x="10" y="10" width="64" height="5" fill="#E5252A" rx="2.5"/>
 <text x="30" y="54" fill="#0D1117" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="23" font-weight="700" letter-spacing="2">CONTRIBUTION CITY // 3D ACTIVITY</text>
-<text x="870" y="54" text-anchor="end" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14">NOV 2025 - NOV 2026</text>
+<text x="870" y="54" text-anchor="end" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14">NOV 2025 - DEC 2026</text>
 <g><title>0 contributions on 2025-11-30</title><path d="M 148.0 183.5 L 161.0 190.0 L 148.0 196.5 L 135.0 190.0 Z" fill="#e8e2d8"/></g>
 <g><title>0 contributions on 2025-12-01</title><path d="M 135.0 190.0 L 148.0 196.5 L 135.0 203.0 L 122.0 196.5 Z" fill="#e8e2d8"/></g>
 <g><title>0 contributions on 2025-12-07</title><path d="M 161.0 190.0 L 174.0 196.5 L 161.0 203.0 L 148.0 196.5 Z" fill="#e8e2d8"/></g>
@@ -547,6 +547,9 @@
 <g><title>248 contributions on 2026-11-23</title><path d="M 785.0 413.0 L 798.0 419.5 L 798.0 534.5 L 785.0 528.0 Z" fill="#654906"/>
 <path d="M 811.0 413.0 L 798.0 419.5 L 798.0 534.5 L 811.0 528.0 Z" fill="#8f6808"/>
 <path d="M 798.0 406.5 L 811.0 413.0 L 798.0 419.5 L 785.0 413.0 Z" fill="#B8860B"/></g>
+<g><title>73 contributions on 2026-11-29</title><path d="M 811.0 490.6 L 824.0 497.1 L 824.0 534.5 L 811.0 528.0 Z" fill="#654906"/>
+<path d="M 837.0 490.6 L 824.0 497.1 L 824.0 534.5 L 837.0 528.0 Z" fill="#8f6808"/>
+<path d="M 824.0 484.1 L 837.0 490.6 L 824.0 497.1 L 811.0 490.6 Z" fill="#B8860B"/></g>
 <g><title>0 contributions on 2026-10-31</title><path d="M 681.0 528.0 L 694.0 534.5 L 681.0 541.0 L 668.0 534.5 Z" fill="#e8e2d8"/></g>
 <g><title>0 contributions on 2026-11-06</title><path d="M 707.0 528.0 L 720.0 534.5 L 707.0 541.0 L 694.0 534.5 Z" fill="#e8e2d8"/></g>
 <g><title>0 contributions on 2026-11-12</title><path d="M 733.0 528.0 L 746.0 534.5 L 733.0 541.0 L 720.0 534.5 Z" fill="#e8e2d8"/></g>
@@ -556,6 +559,9 @@
 <g><title>26 contributions on 2026-11-24</title><path d="M 772.0 518.0 L 785.0 524.5 L 785.0 541.0 L 772.0 534.5 Z" fill="#7b383a"/>
 <path d="M 798.0 518.0 L 785.0 524.5 L 785.0 541.0 L 798.0 534.5 Z" fill="#ae5053"/>
 <path d="M 785.0 511.5 L 798.0 518.0 L 785.0 524.5 L 772.0 518.0 Z" fill="#e0676b"/></g>
+<g><title>2 contributions on 2026-11-30</title><path d="M 798.0 528.6 L 811.0 535.1 L 811.0 541.0 L 798.0 534.5 Z" fill="#846465"/>
+<path d="M 824.0 528.6 L 811.0 535.1 L 811.0 541.0 L 824.0 534.5 Z" fill="#bb8e8f"/>
+<path d="M 811.0 522.1 L 824.0 528.6 L 811.0 535.1 L 798.0 528.6 Z" fill="#f0b7b8"/></g>
 <g><title>0 contributions on 2026-11-07</title><path d="M 694.0 534.5 L 707.0 541.0 L 694.0 547.5 L 681.0 541.0 Z" fill="#e8e2d8"/></g>
 <g><title>0 contributions on 2026-11-13</title><path d="M 720.0 534.5 L 733.0 541.0 L 720.0 547.5 L 707.0 541.0 Z" fill="#e8e2d8"/></g>
 <g><title>241 contributions on 2026-11-19</title><path d="M 733.0 429.1 L 746.0 435.6 L 746.0 547.5 L 733.0 541.0 Z" fill="#654906"/>
@@ -564,6 +570,9 @@
 <g><title>2 contributions on 2026-11-25</title><path d="M 759.0 535.1 L 772.0 541.6 L 772.0 547.5 L 759.0 541.0 Z" fill="#846465"/>
 <path d="M 785.0 535.1 L 772.0 541.6 L 772.0 547.5 L 785.0 541.0 Z" fill="#bb8e8f"/>
 <path d="M 772.0 528.6 L 785.0 535.1 L 772.0 541.6 L 759.0 535.1 Z" fill="#f0b7b8"/></g>
+<g><title>1 contributions on 2026-12-01</title><path d="M 785.0 535.6 L 798.0 542.1 L 798.0 547.5 L 785.0 541.0 Z" fill="#846465"/>
+<path d="M 811.0 535.6 L 798.0 542.1 L 798.0 547.5 L 811.0 541.0 Z" fill="#bb8e8f"/>
+<path d="M 798.0 529.1 L 811.0 535.6 L 798.0 542.1 L 785.0 535.6 Z" fill="#f0b7b8"/></g>
 <g><title>0 contributions on 2026-11-14</title><path d="M 707.0 541.0 L 720.0 547.5 L 707.0 554.0 L 694.0 547.5 Z" fill="#e8e2d8"/></g>
 <g><title>3 contributions on 2026-11-20</title><path d="M 720.0 541.2 L 733.0 547.7 L 733.0 554.0 L 720.0 547.5 Z" fill="#846465"/>
 <path d="M 746.0 541.2 L 733.0 547.7 L 733.0 554.0 L 746.0 547.5 Z" fill="#bb8e8f"/>
@@ -571,16 +580,28 @@
 <g><title>4 contributions on 2026-11-26</title><path d="M 746.0 540.7 L 759.0 547.2 L 759.0 554.0 L 746.0 547.5 Z" fill="#846465"/>
 <path d="M 772.0 540.7 L 759.0 547.2 L 759.0 554.0 L 772.0 547.5 Z" fill="#bb8e8f"/>
 <path d="M 759.0 534.2 L 772.0 540.7 L 759.0 547.2 L 746.0 540.7 Z" fill="#f0b7b8"/></g>
+<g><title>1 contributions on 2026-12-02</title><path d="M 772.0 542.1 L 785.0 548.6 L 785.0 554.0 L 772.0 547.5 Z" fill="#846465"/>
+<path d="M 798.0 542.1 L 785.0 548.6 L 785.0 554.0 L 798.0 547.5 Z" fill="#bb8e8f"/>
+<path d="M 785.0 535.6 L 798.0 542.1 L 785.0 548.6 L 772.0 542.1 Z" fill="#f0b7b8"/></g>
 <g><title>0 contributions on 2026-11-21</title><path d="M 720.0 547.5 L 733.0 554.0 L 720.0 560.5 L 707.0 554.0 Z" fill="#e8e2d8"/></g>
 <g><title>5 contributions on 2026-11-27</title><path d="M 733.0 546.8 L 746.0 553.3 L 746.0 560.5 L 733.0 554.0 Z" fill="#846465"/>
 <path d="M 759.0 546.8 L 746.0 553.3 L 746.0 560.5 L 759.0 554.0 Z" fill="#bb8e8f"/>
 <path d="M 746.0 540.3 L 759.0 546.8 L 746.0 553.3 L 733.0 546.8 Z" fill="#f0b7b8"/></g>
+<g><title>7 contributions on 2026-12-03</title><path d="M 759.0 545.9 L 772.0 552.4 L 772.0 560.5 L 759.0 554.0 Z" fill="#846465"/>
+<path d="M 785.0 545.9 L 772.0 552.4 L 772.0 560.5 L 785.0 554.0 Z" fill="#bb8e8f"/>
+<path d="M 772.0 539.4 L 785.0 545.9 L 772.0 552.4 L 759.0 545.9 Z" fill="#f0b7b8"/></g>
 <g><title>77 contributions on 2026-11-28</title><path d="M 720.0 521.3 L 733.0 527.8 L 733.0 567.0 L 720.0 560.5 Z" fill="#654906"/>
 <path d="M 746.0 521.3 L 733.0 527.8 L 733.0 567.0 L 746.0 560.5 Z" fill="#8f6808"/>
 <path d="M 733.0 514.8 L 746.0 521.3 L 733.0 527.8 L 720.0 521.3 Z" fill="#B8860B"/></g>
-<text x="30" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">1278</text>
+<g><title>8 contributions on 2026-12-04</title><path d="M 746.0 552.0 L 759.0 558.5 L 759.0 567.0 L 746.0 560.5 Z" fill="#846465"/>
+<path d="M 772.0 552.0 L 759.0 558.5 L 759.0 567.0 L 772.0 560.5 Z" fill="#bb8e8f"/>
+<path d="M 759.0 545.5 L 772.0 552.0 L 759.0 558.5 L 746.0 552.0 Z" fill="#f0b7b8"/></g>
+<g><title>1 contributions on 2026-12-05</title><path d="M 733.0 561.6 L 746.0 568.1 L 746.0 573.5 L 733.0 567.0 Z" fill="#846465"/>
+<path d="M 759.0 561.6 L 746.0 568.1 L 746.0 573.5 L 759.0 567.0 Z" fill="#bb8e8f"/>
+<path d="M 746.0 555.1 L 759.0 561.6 L 746.0 568.1 L 733.0 561.6 Z" fill="#f0b7b8"/></g>
+<text x="30" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">1279</text>
 <text x="30" y="616" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.5">CONTRIBUTIONS / YEAR</text>
-<text x="230" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">110</text>
+<text x="230" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">111</text>
 <text x="230" y="616" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.5">ACTIVE DAYS</text>
 <text x="400" y="594" fill="#E5252A" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="19" font-weight="700">248</text>
 <text x="400" y="616" fill="#5b6470" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.5">BEST DAY - NOV 23, 2026</text>
