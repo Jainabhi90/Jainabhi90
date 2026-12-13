@@ -13,7 +13,7 @@ Off the editor: Finance Head of the Sports Club (2025-26) and the Open Source Cl
 <details>
 <summary>Education quick facts</summary>
 
-B.Tech CSE (AI & ML), Vedam School of Technology, batch 2025–2029. CGPA 8.95/10 (9.13 first semester). JEE Main 91.56 percentile; qualified JEE Advanced and BITSAT; VITEEE rank 4,570. 150+ LeetCode problems solved, mostly in Java.
+B.Tech CSE (AI & ML), Vedam School of Technology, batch 2025–2029. CGPA 8.95/10 (9.13 first semester). JEE Main 91.56 percentile; qualified JEE Advanced. 150+ LeetCode problems solved, mostly in Java.
 
 </details>
 
