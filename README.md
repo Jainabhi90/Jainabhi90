@@ -2,18 +2,18 @@
 
 ## 🎙️ About
 
-I'm a second-year B.Tech CSE (AI & ML) student at Vedam School of Technology, Pune (batch 2025-2029). College is my launchpad: instead of stopping at coursework, I design, build and ship real products that people actually use.
+Second-year B.Tech CSE (AI & ML) student at Vedam School of Technology, Pune. I learn by shipping, not just coursework.
 
-Right now that's **NioLearn** - an admissions platform for Indian students, live and taking users, with timed assessments and Razorpay checkout. I build it as co-founder & CTO. Behind it is **EduOS**, a multi-tenant K-12 school operating system with strict tenant isolation. My public repos include **GitHub Analyser** (turns any GitHub profile into charts and a score), **Fnatics** (AI-assisted DSA practice, built at Vedam's 24-hour hackathon, which I co-organized), a temple community portal and a CGPA calculator for my college.
+Co-founder & CTO of **NioLearn**, an admissions platform for Indian students, live and taking users: timed assessments, server-side scoring, Razorpay checkout. Behind it is **EduOS**, a multi-tenant K-12 school operating system with strict tenant isolation.
 
-Off the editor, I run things too: Finance Head of the Sports Club (2025-26), Finance Head of the Open Source Club (2026-27), and offline marketing core for NOESIS 2027, our tech fest. State-level badminton player when I'm not shipping.
+Public repos: **GitHub Analyser** turns any profile into charts and a score, **ArbDetector** matches equivalent markets across Kalshi and Polymarket with fees accounted for, **Insta-CRM** is an Instagram CRM concept, and **Fnatics** is AI-assisted DSA practice built at Vedam's 24-hour hackathon, which I co-organized.
 
-Open to software engineering opportunities and interesting collaborations.
+Off the editor: Finance Head of the Sports Club (2025-26) and the Open Source Club (2026-27), offline marketing core for NOESIS 2027. State-level badminton player when I'm not shipping. Open to software engineering roles and interesting collaborations.
 
 <details>
 <summary>Education quick facts</summary>
 
-B.Tech CSE (AI & ML), Vedam School of Technology, batch 2025–2029. CGPA 8.95/10 (9.13 first semester). JEE Main 91.56 percentile; qualified JEE Advanced and BITSAT; VITEEE rank 4,570. Class 12 ~94%, Class 10 97.6% (school topper). 150+ LeetCode problems solved, mostly in Java.
+B.Tech CSE (AI & ML), Vedam School of Technology, batch 2025–2029. CGPA 8.95/10 (9.13 first semester). JEE Main 91.56 percentile; qualified JEE Advanced and BITSAT; VITEEE rank 4,570. 150+ LeetCode problems solved, mostly in Java.
 
 </details>
 
@@ -62,4 +62,4 @@ B.Tech CSE (AI & ML), Vedam School of Technology, batch 2025–2029. CGPA 8.95/1
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-abhirajjain.me-0D1117?style=flat-square&logo=googlechrome&logoColor=FFD338&labelColor=161B22)](https://abhirajjain.me)
 [![GitHub](https://img.shields.io/badge/GITHUB-Jainabhi90-0D1117?style=flat-square&logo=github&logoColor=F5F5F5&labelColor=161B22)](https://github.com/Jainabhi90)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-abhiraj--jain-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2&labelColor=161B22)](https://in.linkedin.com/in/abhiraj-jain)
-<sub>Last refreshed: 13 Dec 2026</sub>
+<sub>Last refreshed: 14 Dec 2026</sub>
